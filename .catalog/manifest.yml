@@ -1,0 +1,11 @@
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/apfxtech/FlipperRooftop.git
+    commit_sha: "0"
+
+short_description: Rooftop Rescue is a helicopter rescue game for Flipper Zero
+description: "@.catalog/APPSTORE.md"
+changelog: "@.catalog/CHANGELOG.md"
+screenshots:
+  - ".catalog/screenshots/1.png"

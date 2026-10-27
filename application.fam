@@ -1,0 +1,20 @@
+App(
+    appid="rooftop",
+    name="Rooftop Rescue",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="rooftop_app",
+    requires=["gui"],
+    sources=[
+        "game/main.cpp",
+        "game/render.cpp",
+        "game/audio.cpp",
+        "game/rooftop.cpp",
+    ],
+    stack_size=4 * 1024,
+    fap_category="Games",
+    fap_icon=".catalog/icon_10px.png",
+    fap_author="@apfxtech",
+    fap_weburl="https://github.com/apfxtech/FlipperRooftop.git",
+    fap_version="1.0",
+    fap_description="Rooftop rescue game ported from Arduboy.",
+)
