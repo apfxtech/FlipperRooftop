@@ -46,23 +46,6 @@ one to three seconds later. No new survivor appears on a building that is alread
 shaking, and one on a collapsing building can no longer grab the rope. A roof holds
 two survivors at most, three in the late stages.
 
-## Stages
-
-The game runs in stages. Each stage sets how many people must be rescued to move
-on, and the same number caps how many can be waiting on the roofs or riding in
-the helicopter at once. While there is room under the cap, a new survivor appears
-every three to five seconds.
-
-| Stage | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| People | 1 | 2 | 3 | 3 | 4 | 6 | 3 | 3 | 5 | 7 | 1 | 4 |
-
-| Stage | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| People | 5 | 5 | 6 | 6 | 3 | 5 | 7 | 8 | 9 | 10 | 11 | 12 |
-
-Stage 24 is reached after 117 rescues and lasts for the rest of the game.
-
 ## UFO
 
 Two minutes into a game a UFO drifts across the sky from left to right on a wave,
@@ -134,10 +117,3 @@ as well.
 control and a sound toggle fix by Mr.Blinky and memory savings by Pharap.
 
 The Flipper Zero port is by ApertureFox Technology.
-
-## Donation
-
-| Service | Remark | QR Code | Link |
-|---|---|---|---|
-| <img src="https://cdn.simpleicons.org/boosty" alt="Boosty" width="14"/> **Boosty** | Support the project | <div align="center"><a href="https://boosty.to/apfxtech/donate"><img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fboosty.to%2Fapfxtech%2Fdonate" alt="Boosty donation QR code" width="140"/></a></div> | [boosty.to/apfxtech/donate](https://boosty.to/apfxtech/donate) |
-| <img src="https://raw.githubusercontent.com/gist/PonomareVlad/55c8708f11702b4df629ae61129a9895/raw/1657350724dab66f2ad68ea034c480a2df2a1dfd/YooMoney.svg" alt="YooMoney" width="14"/> **YooMoney** | RU payments only | <div align="center"><a href="https://yoomoney.ru/fundraise/1IV33POM6H4.260711"><img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https%3A%2F%2Fyoomoney.ru%2Ffundraise%2F1IV33POM6H4.260711" alt="YooMoney donation QR code" width="140"/></a></div> | [yoomoney.ru/fundraise/1IV33POM6H4.260711](https://yoomoney.ru/fundraise/1IV33POM6H4.260711) |
